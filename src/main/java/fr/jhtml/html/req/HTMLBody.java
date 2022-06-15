@@ -8,6 +8,9 @@ import fr.jhtml.html.References;
 import java.io.IOException;
 import java.util.logging.Level;
 
+
+//WARNING: OLD CLASSES ! I let that here maybe if I need it later for something else. So don't give too much attention here.
+//All you need is in req.HTMLContent <-
 public class HTMLBody {
 
     private String git = "https://github.com/JourBoon/JHtmlLib";

@@ -9,6 +9,9 @@ import java.io.IOException;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
+
+//WARNING: OLD CLASSES ! I let that here maybe if I need it later for something else. So don't give too much attention here.
+//All you need is in req.HTMLContent <-
 public class HTMLAll {
 
     private String git = "https://github.com/JourBoon/JHtmlLib";
